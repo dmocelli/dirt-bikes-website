@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <rect width="800" height="480" fill="#13160f"/>
+  <path d="M0 360 C170 290 285 405 430 340 C570 280 650 330 800 260 L800 480 L0 480Z" fill="#57341f"/>
+  <circle cx="230" cy="330" r="72" fill="none" stroke="#f4f0e6" stroke-width="22"/><circle cx="585" cy="330" r="72" fill="none" stroke="#f4f0e6" stroke-width="22"/>
+  <path d="M232 320 L368 245 L505 320 L585 318 L505 205 L360 205 L290 286" fill="none" stroke="#f4f0e6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M360 205 L430 135 L505 205" fill="none" stroke="#f4f0e6" stroke-width="18" stroke-linecap="round"/>
+  <path d="M430 135 L515 126" stroke="#f4f0e6" stroke-width="16" stroke-linecap="round"/>
+  <path d="M335 222 L445 198 L510 270 L363 275 Z" fill="#d96f24"/>
+  <path d="M286 284 C320 248 370 232 424 236" stroke="#acbf4a" stroke-width="16" stroke-linecap="round"/>
+  <text x="55" y="85" font-family="Arial" font-size="40" font-weight="800" fill="#f4f0e6">MOTO SERIES</text>
+</svg>

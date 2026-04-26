@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#e8dfce"/>
+  <circle cx="760" cy="120" r="70" fill="#d96f24" opacity=".9"/>
+  <path d="M0 395 C180 320 320 450 520 360 C720 270 820 340 1000 250 L1000 560 L0 560Z" fill="#8a5a35"/>
+  <path d="M0 460 C280 400 470 520 1000 405 L1000 560 L0 560Z" fill="#342519" opacity=".8"/>
+  <circle cx="315" cy="355" r="75" fill="none" stroke="#10130f" stroke-width="24"/><circle cx="660" cy="355" r="75" fill="none" stroke="#10130f" stroke-width="24"/>
+  <path d="M315 348 L438 280 L548 350 L660 350 L585 235 L445 230 L370 300" fill="none" stroke="#10130f" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M438 228 L505 150 L590 235" stroke="#10130f" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <path d="M505 150 L590 140" stroke="#10130f" stroke-width="18" stroke-linecap="round"/>
+  <path d="M415 250 L535 235 L590 300 L430 305 Z" fill="#d96f24"/>
+  <circle cx="500" cy="135" r="33" fill="#10130f"/>
+  <path d="M490 165 L450 235 L525 230 L565 290" stroke="#10130f" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="105" font-family="Arial" font-size="54" font-weight="900" fill="#10130f">Built for the dirt.</text>
+  <text x="73" y="155" font-family="Arial" font-size="28" font-weight="700" fill="#d96f24">Engineered for riders who want more.</text>
+</svg>
